@@ -100,23 +100,23 @@ python -m http.server 8000
 
 ## 7. Tautan Website
 
-- **Website:** (Masukkan tautan GitHub Pages setelah dipublikasikan.)
-- **Repository GitHub:** (Masukkan tautan repository GitHub.)
+- **Website:** https://tiaraazahrq077-bot.github.io/project-uas-portalberita/
+- **Repository GitHub:** https://github.com/tiaraazahrq077-bot/project-uas-portalberita/
 
 ## 8. Screenshot Website
 
-Screenshot tampilan website dapat ditambahkan ke folder `screenshots/`.
+Screenshot tampilan website dapat ditambahkan ke folder `images/`.
 
 **Tampilan Komputer**
 
-![Tampilan Website Desktop](Screenshot_deskop.png)
+![Tampilkan Website Deskop](images/Screenshot_deskop.png)
 
 **Tampilan Smartphone**
 
-![Tampilan Website Smartphone](Screenshot_smartphone.png)
+![Tampilkan Website Smartphone](images/Screenshot_smartphone.png)
 
 ## 9. Video Tutorial
 
-- **Video Tutorial:** (https://youtu.be/GO2XNyW40rU)
+- **Video Tutorial:** https://youtu.be/GO2XNyW40rU
 
 Video berisi penjelasan mengenai tujuan website, fitur utama, cara penggunaan, serta penerapan HTML, CSS, JavaScript, jQuery, DOM, event handling, dan AJAX.
