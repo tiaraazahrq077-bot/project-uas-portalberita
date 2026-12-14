@@ -1,0 +1,1009 @@
+
+/* =========================================
+   1. VARIABEL WARNA DAN TIPOGRAFI
+========================================= */
+:root {
+    --ink: #14182b;
+    --ink-soft: #4a5170;
+    --navy: #1b2a5c;
+    --navy-dark: #111b3d;
+    --gold: #f2b705;
+    --gold-soft: #fff3c4;
+    --paper: #f5f7fb;
+    --white: #ffffff;
+    --line: #d9deec;
+    --red: #c62828;
+    --green: #1b7f4b;
+
+    --radius: 10px;
+
+    --font-head: "Newsreader", Georgia, "Times New Roman", serif;
+    --font-body: "Public Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================================
+   2. PENGATURAN DASAR
+========================================= */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: var(--navy);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-head);
+    line-height: 1.2;
+    margin: 0 0 0.5em;
+    color: var(--navy-dark);
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+p {
+    margin: 0 0 1em;
+}
+
+.wrap {
+    width: min(1120px, 92%);
+    margin-inline: auto;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    background: var(--gold);
+    color: var(--ink);
+    padding: 0.6rem 1rem;
+    z-index: 200;
+}
+
+.skip-link:focus {
+    left: 0;
+}
+
+:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 2px;
+}
+
+/* =========================================
+   3. HEADER DAN NAVIGASI
+========================================= */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--navy);
+    color: var(--white);
+    border-bottom: 4px solid var(--gold);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 68px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: var(--white);
+}
+
+.logo-toga {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    font-size: 52px;
+    flex-shrink: 0;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    background: var(--gold);
+    color: var(--navy-dark);
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 1.6rem;
+    border-radius: 8px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.brand-text strong {
+    font-family: var(--font-head);
+    font-size: 1.2rem;
+}
+
+.brand-text small {
+    font-size: 0.75rem;
+    color: #c9d1f0;
+}
+
+.menu {
+    display: flex;
+    gap: 0.25rem;
+    align-items: center;
+}
+
+.menu a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.menu a:hover,
+.menu a.aktif {
+    background: rgba(255, 255, 255, 0.14);
+}
+
+.badge {
+    display: inline-block;
+    min-width: 1.4em;
+    padding: 0 0.4em;
+    text-align: center;
+    background: var(--gold);
+    color: var(--navy-dark);
+    border-radius: 99px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.btn-menu {
+    display: none;
+    background: none;
+    border: 0;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.btn-menu span {
+    display: block;
+    width: 24px;
+    height: 3px;
+    background: var(--white);
+    margin: 5px 0;
+    border-radius: 2px;
+}
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+.hero {
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+    padding-top: 2.5rem;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 2.5rem;
+    align-items: center;
+    padding-bottom: 2rem;
+}
+
+.hero-date {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+}
+
+.hero-desc {
+    color: var(--ink-soft);
+    font-size: 1.05rem;
+    max-width: 58ch;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.25rem 0 1.5rem;
+}
+
+.stats {
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+.stats div {
+    border-left: 4px solid var(--gold);
+    padding-left: 0.75rem;
+}
+
+.stats dt {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+}
+
+.stats dd {
+    margin: 0;
+    font-family: var(--font-head);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.hero-figure {
+    margin: 0;
+}
+
+.hero-figure img {
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    width: 100%;
+}
+
+.hero-figure figcaption {
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+    margin-top: 0.5rem;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    background: var(--gold-soft);
+    border: 1px solid #ecd27a;
+    border-radius: var(--radius);
+    padding: 0.6rem 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.banner p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.banner-close {
+    background: none;
+    border: 0;
+    text-decoration: underline;
+    cursor: pointer;
+    font: inherit;
+    color: var(--navy);
+}
+
+/* =========================================
+   5. TOMBOL
+========================================= */
+.btn {
+    display: inline-block;
+    font: inherit;
+    font-weight: 600;
+    padding: 0.7rem 1.3rem;
+    border-radius: 8px;
+    border: 2px solid var(--navy);
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.15s, color 0.15s;
+}
+
+.btn-primary {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--navy-dark);
+}
+
+.btn-ghost {
+    background: transparent;
+    color: var(--navy);
+}
+
+.btn-ghost:hover {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.btn-small {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+    background: var(--white);
+    color: var(--navy);
+}
+
+.btn-small:hover {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.btn-danger {
+    border-color: var(--red);
+    color: var(--red);
+}
+
+.btn-danger:hover {
+    background: var(--red);
+    color: var(--white);
+}
+
+/* =========================================
+   6. SECTION UMUM
+========================================= */
+.section {
+    padding: 3.5rem 0;
+}
+
+.section-alt {
+    background: var(--white);
+    border-block: 1px solid var(--line);
+}
+
+.section-head {
+    margin-bottom: 1.5rem;
+}
+
+.section-head p {
+    color: var(--ink-soft);
+    max-width: 62ch;
+}
+
+/* =========================================
+   7. DAFTAR BERITA
+========================================= */
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.filter-btn {
+    font: inherit;
+    font-size: 0.9rem;
+    padding: 0.4rem 0.95rem;
+    border: 1.5px solid var(--line);
+    background: var(--white);
+    border-radius: 99px;
+    cursor: pointer;
+    color: var(--ink);
+}
+
+.filter-btn:hover {
+    border-color: var(--navy);
+}
+
+.filter-btn.aktif {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+}
+
+.search input {
+    font: inherit;
+    padding: 0.55rem 0.9rem;
+    border: 1.5px solid var(--line);
+    border-radius: 8px;
+    min-width: 220px;
+    background: var(--white);
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.search input.fokus {
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px var(--gold-soft);
+}
+
+.status {
+    min-height: 1.5em;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+}
+
+.status.ok {
+    color: var(--green);
+}
+
+.status.gagal {
+    color: var(--red);
+    font-weight: 500;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+}
+
+.news-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.18s, border-color 0.18s;
+}
+
+.news-card.sorot {
+    transform: translateY(-4px);
+    border-color: var(--navy);
+}
+
+.news-card.tersimpan {
+    border-color: var(--gold);
+    box-shadow: inset 0 0 0 2px var(--gold);
+}
+
+.news-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: var(--line);
+}
+
+.news-body {
+    padding: 1rem 1.1rem 1.2rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.tag {
+    align-self: flex-start;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.15rem 0.6rem;
+    background: var(--gold-soft);
+    border-radius: 99px;
+    color: var(--navy-dark);
+    margin-bottom: 0.5rem;
+}
+
+.news-body h3 {
+    font-size: 1.15rem;
+}
+
+.news-body p {
+    color: var(--ink-soft);
+    font-size: 0.93rem;
+    flex: 1;
+}
+
+.meta {
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+    margin: 0;
+}
+
+.empty {
+    color: var(--ink-soft);
+    font-style: italic;
+}
+
+/* =========================================
+   8. ACCORDION PENGUMUMAN
+========================================= */
+.accordion {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 820px;
+}
+
+.acc-item {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--paper);
+}
+
+.acc-title {
+    width: 100%;
+    text-align: left;
+    font: inherit;
+    font-weight: 600;
+    background: none;
+    border: 0;
+    padding: 1rem 1.2rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    color: var(--navy-dark);
+}
+
+.acc-title small {
+    font-weight: 400;
+    color: var(--ink-soft);
+    white-space: nowrap;
+}
+
+.acc-body {
+    display: none;
+    padding: 0 1.2rem 1rem;
+    color: var(--ink-soft);
+}
+
+.penting {
+    border-left: 5px solid var(--red);
+}
+
+/* =========================================
+   9. DAFTAR BACA
+========================================= */
+.read-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.6rem;
+    max-width: 720px;
+}
+
+.read-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    background: var(--white);
+    border: 1px solid var(--line);
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+}
+
+.hapus-baca {
+    font: inherit;
+    font-size: 0.85rem;
+    color: var(--red);
+    background: none;
+    border: 0;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* =========================================
+   10. FORM KIRIM INFORMASI
+========================================= */
+.form-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.field {
+    margin-bottom: 1rem;
+}
+
+.field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.92rem;
+    margin-bottom: 0.3rem;
+}
+
+.req {
+    color: var(--red);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    font: inherit;
+    padding: 0.65rem 0.8rem;
+    border: 1.5px solid #b9c0d8;
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--ink);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--navy);
+}
+
+.is-invalid {
+    border-color: var(--red) !important;
+    background: #fff6f6;
+}
+
+.is-valid {
+    border-color: var(--green) !important;
+}
+
+.err {
+    color: var(--red);
+    font-size: 0.85rem;
+    margin: 0.3rem 0 0;
+    min-height: 1.1em;
+}
+
+.hint {
+    color: var(--navy);
+    font-size: 0.85rem;
+    margin: 0.3rem 0 0;
+}
+
+.counter {
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+    text-align: right;
+    margin: 0.2rem 0 0;
+}
+
+.counter.batas {
+    color: var(--red);
+    font-weight: 600;
+}
+
+.field.check {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 0.6rem;
+    align-items: center;
+}
+
+.field.check label {
+    margin: 0;
+    font-weight: 500;
+}
+
+.field.check .err {
+    grid-column: 1 / -1;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+/* =========================================
+   11. PANEL DAN TABEL DATA
+========================================= */
+.data-panel {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+}
+
+.data-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.data-head h3 {
+    margin: 0;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    background: var(--white);
+}
+
+th,
+td {
+    text-align: left;
+    padding: 0.6rem 0.7rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+th {
+    background: var(--navy);
+    color: var(--white);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.btn-hapus {
+    font: inherit;
+    font-size: 0.82rem;
+    border: 1.5px solid var(--red);
+    color: var(--red);
+    background: var(--white);
+    border-radius: 6px;
+    padding: 0.2rem 0.6rem;
+    cursor: pointer;
+}
+
+.btn-hapus:hover {
+    background: var(--red);
+    color: var(--white);
+}
+
+.baris-baru {
+    animation: sorot 1.4s ease-out;
+}
+
+@keyframes sorot {
+    from {
+        background: var(--gold-soft);
+    }
+
+    to {
+        background: transparent;
+    }
+}
+
+.summary {
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    margin: 0.9rem 0 0;
+}
+
+/* =========================================
+   12. KONTAK DAN FOOTER
+========================================= */
+.contact {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 2rem;
+}
+
+address {
+    font-style: normal;
+    color: var(--ink-soft);
+}
+
+.site-footer {
+    background: var(--navy-dark);
+    color: #c9d1f0;
+    padding: 1.5rem 0;
+    font-size: 0.88rem;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* =========================================
+   13. MODAL, TOAST, DAN TOMBOL KE ATAS
+========================================= */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 27, 61, 0.7);
+    z-index: 150;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.modal-box {
+    position: relative;
+    background: var(--white);
+    max-width: 680px;
+    margin: 3vh auto;
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.modal-box img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.modal-content {
+    padding: 1.25rem 1.5rem 1.75rem;
+}
+
+.modal-content p {
+    color: var(--ink);
+}
+
+.modal-close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    font: inherit;
+    font-weight: 600;
+    background: var(--white);
+    border: 0;
+    border-radius: 6px;
+    padding: 0.35rem 0.8rem;
+    cursor: pointer;
+}
+
+.toast-area {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 300;
+    display: grid;
+    gap: 0.5rem;
+    width: min(360px, calc(100% - 2rem));
+}
+
+.toast {
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    color: var(--white);
+    font-size: 0.92rem;
+    background: var(--navy);
+}
+
+.toast.sukses {
+    background: var(--green);
+}
+
+.toast.error {
+    background: var(--red);
+}
+
+.to-top {
+    display: none;
+    position: fixed;
+    left: 1rem;
+    bottom: 1rem;
+    z-index: 90;
+    font: inherit;
+    font-weight: 600;
+    background: var(--gold);
+    color: var(--navy-dark);
+    border: 0;
+    border-radius: 99px;
+    padding: 0.6rem 1.1rem;
+    cursor: pointer;
+}
+
+/* =========================================
+   14. RESPONSIVE / TAMPILAN MOBILE
+========================================= */
+@media (max-width: 900px) {
+    .hero-grid,
+    .form-layout,
+    .contact {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-figure {
+        order: -1;
+    }
+}
+
+@media (max-width: 760px) {
+    .btn-menu {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        background: var(--navy);
+        padding: 0.5rem 4%;
+        border-bottom: 4px solid var(--gold);
+    }
+
+    .menu.buka {
+        display: flex;
+    }
+
+    .menu a {
+        padding: 0.8rem;
+    }
+
+    .field-row {
+        grid-template-columns: 1fr;
+    }
+
+    .search input {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .search {
+        flex: 1 1 100%;
+    }
+
+    .brand-text small {
+        display: none;
+    }
+}
+
+/* =========================================
+   15. PENGATURAN ANIMASI
+========================================= */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

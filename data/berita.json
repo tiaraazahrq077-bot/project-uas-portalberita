@@ -1,0 +1,117 @@
+
+{
+  "berita": [
+    {
+      "id": 1,
+      "kategori": "Akademik",
+      "judul": "Jadwal Ujian Akhir Semester Ganjil 2026/2027 Resmi Dirilis",
+      "ringkasan": "Ujian Akhir Semester Ganjil berlangsung mulai pertengahan Desember dengan sistem ujian dan proyek.",
+      "tanggal": "5 Des 2026",
+      "penulis": "Redaksi Akademik",
+      "gambar": "images/berita1.jpeg",
+      "isi": [
+        "Program Studi Sistem Informasi Universitas Pamulang Kampus Serang merilis jadwal Ujian Akhir Semester Ganjil Tahun Akademik 2026/2027.",
+        "Sejumlah mata kuliah menggunakan penilaian berbasis proyek, salah satunya Pemrograman Web 1 yang dikumpulkan lewat repository GitHub.",
+        "Mahasiswa diminta memeriksa ruang dan waktu ujian di papan pengumuman dan portal akademik."
+      ]
+    },
+    {
+      "id": 2,
+      "kategori": "Kemahasiswaan",
+      "judul": "BEM Gelar Kegiatan Bakti Sosial di Desa Sekitar Kampus",
+      "ringkasan": "Puluhan mahasiswa turun langsung membantu warga dalam kegiatan bakti sosial akhir pekan.",
+      "tanggal": "3 Des 2026",
+      "penulis": "Tim Humas BEM",
+      "gambar": "images/berita2.jpeg",
+      "isi": [
+        "Badan Eksekutif Mahasiswa menggelar bakti sosial berupa pembersihan lingkungan dan penyuluhan literasi digital.",
+        "Kegiatan diikuti lebih dari 50 mahasiswa dari berbagai program studi.",
+        "Panitia menyampaikan bahwa kegiatan serupa akan dijadwalkan rutin setiap semester."
+      ]
+    },
+    {
+      "id": 3,
+      "kategori": "Prestasi",
+      "judul": "Mahasiswa Sistem Informasi Raih Juara Lomba Desain Antarmuka",
+      "ringkasan": "Tim mahasiswa membawa pulang juara dua pada lomba desain UI/UX tingkat regional.",
+      "tanggal": "1 Des 2026",
+      "penulis": "Redaksi Prestasi",
+      "gambar": "images/berita3.jpeg",
+      "isi": [
+        "Tim mahasiswa Sistem Informasi meraih juara dua pada lomba desain antarmuka tingkat regional Banten.",
+        "Karya yang diajukan berupa rancangan aplikasi layanan akademik yang mudah digunakan di ponsel.",
+        "Dosen pembimbing berharap prestasi ini memotivasi mahasiswa lain mengikuti kompetisi."
+      ]
+    },
+    {
+      "id": 4,
+      "kategori": "Kegiatan",
+      "judul": "Seminar Nasional Literasi Digital Hadirkan Praktisi Industri",
+      "ringkasan": "Seminar membahas keamanan data pribadi dan etika bermedia sosial bagi generasi muda.",
+      "tanggal": "28 Nov 2026",
+      "penulis": "Panitia Seminar",
+      "gambar": "images/berita4.jpeg",
+      "isi": [
+        "Seminar nasional bertema literasi digital digelar di aula kampus dan dihadiri ratusan peserta.",
+        "Narasumber dari kalangan praktisi membahas keamanan data pribadi, hoaks, dan etika bermedia sosial.",
+        "Peserta memperoleh sertifikat elektronik setelah mengisi daftar hadir."
+      ]
+    },
+    {
+      "id": 5,
+      "kategori": "Beasiswa",
+      "judul": "Pendaftaran Beasiswa Prestasi Akademik Semester Genap Dibuka",
+      "ringkasan": "Mahasiswa dengan IPK minimal tertentu dapat mendaftar hingga akhir bulan.",
+      "tanggal": "25 Nov 2026",
+      "penulis": "Bagian Kemahasiswaan",
+      "gambar": "images/berita5.jpeg",
+      "isi": [
+        "Bagian Kemahasiswaan membuka pendaftaran beasiswa prestasi akademik untuk semester genap.",
+        "Pendaftar wajib melampirkan transkrip nilai, surat keterangan aktif kuliah, dan surat rekomendasi dosen.",
+        "Informasi lengkap persyaratan tersedia di kantor kemahasiswaan."
+      ]
+    },
+    {
+      "id": 6,
+      "kategori": "Pengumuman",
+      "judul": "Perpustakaan Perpanjang Jam Layanan Selama Masa Ujian",
+      "ringkasan": "Perpustakaan buka lebih lama agar mahasiswa dapat belajar dan mengakses referensi.",
+      "tanggal": "20 Nov 2026",
+      "penulis": "Perpustakaan Kampus",
+      "gambar": "images/berita6.jpeg",
+      "isi": [
+        "Perpustakaan kampus memperpanjang jam layanan selama masa ujian akhir semester.",
+        "Mahasiswa dapat memakai ruang baca dan mengakses jurnal digital hingga sore hari.",
+        "Peminjaman buku tetap mengikuti ketentuan yang berlaku."
+      ]
+    },
+    {
+      "id": 7,
+      "kategori": "Akademik",
+      "judul": "Panduan Pengisian KRS Semester Genap Dipublikasikan",
+      "ringkasan": "Mahasiswa diminta berkonsultasi dengan dosen pembimbing akademik sebelum mengisi KRS.",
+      "tanggal": "15 Nov 2026",
+      "penulis": "Redaksi Akademik",
+      "gambar": "images/berita7.jpeg",
+      "isi": [
+        "Panduan pengisian Kartu Rencana Studi semester genap telah dipublikasikan di portal akademik.",
+        "Mahasiswa perlu berkonsultasi dengan dosen pembimbing akademik sebelum menyerahkan KRS.",
+        "Keterlambatan pengisian dapat memengaruhi jadwal perkuliahan."
+      ]
+    },
+    {
+      "id": 8,
+      "kategori": "Kegiatan",
+      "judul": "Workshop Pemrograman Web untuk Pemula Diikuti Antusias Peserta",
+      "ringkasan": "Peserta belajar membuat halaman web interaktif dengan HTML, CSS, dan JavaScript.",
+      "tanggal": "10 Nov 2026",
+      "penulis": "Himpunan Mahasiswa SI",
+      "gambar": "images/berita8.jpeg",
+      "isi": [
+        "Himpunan Mahasiswa Sistem Informasi menggelar workshop pemrograman web untuk pemula.",
+        "Peserta mempraktikkan HTML, CSS, JavaScript, dan jQuery membuat halaman interaktif.",
+        "Panitia berencana menggelar lanjutan dengan topik AJAX dan API."
+      ]
+    }
+  ]
+}

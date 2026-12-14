@@ -1,0 +1,40 @@
+
+{
+  "pengumuman": [
+    {
+      "id": 1,
+      "judul": "Jadwal Ujian Akhir Semester Ganjil",
+      "tanggal": "5 Des 2026",
+      "isi": "UAS Semester Ganjil 2026/2027 dilaksanakan di ruang SB.607 sampai SB.609. Mahasiswa wajib membawa kartu ujian dan hadir 15 menit sebelum waktu mulai.",
+      "penting": true
+    },
+    {
+      "id": 2,
+      "judul": "Batas Pengumpulan Project UAS Pemrograman Web 1",
+      "tanggal": "5 Des 2026",
+      "isi": "Project dikumpulkan berupa satu tautan Repository GitHub paling lambat Sabtu, 19 Desember 2026 pukul 23.59 WIB.",
+      "penting": true
+    },
+    {
+      "id": 3,
+      "judul": "Libur Akademik Akhir Tahun",
+      "tanggal": "1 Des 2026",
+      "isi": "Kegiatan perkuliahan diliburkan sesuai kalender akademik. Layanan administrasi kembali dibuka pada hari kerja pertama bulan Januari.",
+      "penting": false
+    },
+    {
+      "id": 4,
+      "judul": "Pembayaran Biaya Semester Genap",
+      "tanggal": "28 Nov 2026",
+      "isi": "Pembayaran dapat dilakukan melalui bank mitra. Simpan bukti pembayaran sebagai syarat pengisian KRS.",
+      "penting": false
+    },
+    {
+      "id": 5,
+      "judul": "Pendaftaran Wisuda Periode Berikutnya",
+      "tanggal": "20 Nov 2026",
+      "isi": "Mahasiswa yang telah menyelesaikan seluruh kewajiban akademik dapat mendaftar melalui bagian akademik.",
+      "penting": false
+    }
+  ]
+}

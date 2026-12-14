@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Portal berita dan informasi Universitas Pamulang Kampus Serang.">
+
+    <title>Universitas Pamulang | Portal Berita dan Informasi Kampus</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- SKIP LINK -->
+    <a class="skip-link" href="#konten">
+        Lewati ke konten utama
+    </a>
+
+    <!-- HEADER DAN NAVIGASI -->
+    <header class="site-header">
+        <div class="wrap header-inner">
+
+            <a href="#beranda" class="brand" aria-label="Warta Unpam Serang, ke beranda">
+                <span class="logo-toga">🎓</span>
+
+                <span class="brand-text">
+                    <strong>Universitas Pamulang</strong>
+                    <small>Portal Berita dan Informasi Kampus</small>
+                </span>
+            </a>
+
+            <button
+                id="btn-menu"
+                class="btn-menu"
+                aria-expanded="false"
+                aria-controls="menu-utama"
+                aria-label="Buka menu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="menu-utama" class="menu" aria-label="Navigasi utama">
+                <a href="#beranda">Beranda</a>
+                <a href="#berita">Berita</a>
+                <a href="#pengumuman">Pengumuman</a>
+
+                <a href="#daftar-baca">
+                    Daftar Baca
+                    <span id="badge-simpan" class="badge">0</span>
+                </a>
+
+                <a href="#kirim">Kirim Informasi</a>
+                <a href="#kontak">Kontak</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main id="konten">
+
+        <!-- BERANDA -->
+        <section id="beranda" class="hero">
+            <div class="wrap hero-grid">
+
+                <div class="hero-text">
+
+                    <p id="tanggal-hari-ini" class="hero-date"></p>
+
+                    <h1>
+                        Kabar terbaru dari kampus Serang,
+                        dalam satu halaman.
+                    </h1>
+
+                    <p class="hero-desc">
+                        Warta Unpam Serang memuat berita kegiatan,
+                        pengumuman akademik, dan informasi kemahasiswaan
+                        Universitas Pamulang Kampus Serang.
+                        Mahasiswa juga bisa mengirim informasi untuk diterbitkan.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#berita" class="btn btn-primary">
+                            Baca berita
+                        </a>
+
+                        <a href="#kirim" class="btn btn-ghost">
+                            Kirim informasi
+                        </a>
+                    </div>
+
+                    <dl class="stats" aria-label="Ringkasan portal">
+
+                        <div>
+                            <dt>Berita</dt>
+                            <dd id="stat-berita">0</dd>
+                        </div>
+
+                        <div>
+                            <dt>Pengumuman</dt>
+                            <dd id="stat-pengumuman">0</dd>
+                        </div>
+
+                        <div>
+                            <dt>Kiriman masuk</dt>
+                            <dd id="stat-kiriman">0</dd>
+                        </div>
+
+                    </dl>
+                </div>
+
+                <figure class="hero-figure">
+                    <img
+                        src="images/gedung.jpg"
+                        alt="Ilustrasi gedung kampus dengan papan pengumuman"
+                        width="640"
+                        height="480">
+
+                    <figcaption>
+                        Kampus Serang, Jl. Raya Serang-Jakarta, Walantaka
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- BERITA -->
+        <section id="berita" class="section">
+            <div class="wrap">
+
+                <div class="section-head">
+                    <h2>Berita terbaru</h2>
+                    <p>
+                        Klik kartu untuk membaca selengkapnya.
+                        Klik dua kali pada kartu untuk menyimpannya ke Daftar Baca.
+                    </p>
+                </div>
+
+                <div class="toolbar">
+
+                    <div
+                        id="filter-kategori"
+                        class="filters"
+                        role="group"
+                        aria-label="Filter kategori berita">
+
+                        <button
+                            type="button"
+                            class="filter-btn aktif"
+                            data-kategori="Semua">
+                            Semua
+                        </button>
+
+                    </div>
+
+                    <div class="search">
+                        <label for="cari-berita" class="sr-only">
+                            Cari berita
+                        </label>
+
+                        <input
+                            type="search"
+                            id="cari-berita"
+                            placeholder="Cari judul berita..."
+                            autocomplete="off">
+                    </div>
+
+                    <button
+                        type="button"
+                        id="btn-muat-ulang"
+                        class="btn btn-small">
+                        Muat ulang data
+                    </button>
+
+                </div>
+
+                <p
+                    id="status-berita"
+                    class="status"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+                <div id="daftar-berita" class="news-grid"></div>
+
+            </div>
+        </section>
+
+        <!-- PENGUMUMAN -->
+        <section id="pengumuman" class="section section-alt">
+            <div class="wrap">
+
+                <div class="section-head">
+                    <h2>Pengumuman resmi</h2>
+                    <p>
+                        Ketuk judul untuk membuka atau menutup detail pengumuman.
+                    </p>
+                </div>
+
+                <p
+                    id="status-pengumuman"
+                    class="status"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+                <div id="daftar-pengumuman" class="accordion"></div>
+
+            </div>
+        </section>
+
+        <!-- DAFTAR BACA -->
+        <section id="daftar-baca" class="section">
+            <div class="wrap">
+
+                <div class="section-head">
+                    <h2>Daftar baca saya</h2>
+                    <p>
+                        Berita yang Anda simpan tersimpan di browser ini.
+                    </p>
+                </div>
+
+                <p id="kosong-baca" class="empty">
+                    Belum ada berita tersimpan.
+                    Klik dua kali pada kartu berita untuk menyimpannya.
+                </p>
+
+                <ul id="list-baca" class="read-list"></ul>
+
+            </div>
+        </section>
+
+        <!-- FORMULIR KIRIM INFORMASI -->
+        <section id="kirim" class="section section-alt">
+            <div class="wrap form-layout">
+
+                <div>
+
+                    <div class="section-head">
+                        <h2>Kirim informasi ke redaksi</h2>
+
+                        <p>
+                            Punya kabar kegiatan, prestasi, atau info penting?
+                            Isi formulir ini.
+                            Kolom bertanda <span class="req">*</span> wajib diisi.
+                        </p>
+                    </div>
+
+                    <form id="form-kiriman" novalidate>
+
+                        <!-- NAMA DAN NIM -->
+                        <div class="field-row">
+
+                            <div class="field">
+                                <label for="nama">
+                                    Nama lengkap <span class="req">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="nama"
+                                    name="nama"
+                                    placeholder="Lengkapi nama Anda"
+                                    autocomplete="name">
+
+                                <p class="err" id="err-nama" aria-live="polite"></p>
+                            </div>
+
+                            <div class="field">
+                                <label for="nim">
+                                    NIM <span class="req">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="nim"
+                                    name="nim"
+                                    placeholder="Lengkapi NIM Anda"
+                                    autocomplete="off">
+
+                                <p class="err" id="err-nim" aria-live="polite"></p>
+                            </div>
+
+                        </div>
+
+                        <!-- EMAIL DAN TELEPON -->
+                        <div class="field-row">
+
+                            <div class="field">
+                                <label for="email">
+                                    Email <span class="req">*</span>
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="nama@email.com"
+                                    autocomplete="email">
+
+                                <p class="err" id="err-email" aria-live="polite"></p>
+                            </div>
+
+                            <div class="field">
+                                <label for="telepon">
+                                    Nomor telepon <span class="req">*</span>
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="telepon"
+                                    name="telepon"
+                                    placeholder="Lengkapi nomor telepon"
+                                    autocomplete="tel">
+
+                                <p class="err" id="err-telepon" aria-live="polite"></p>
+                            </div>
+
+                        </div>
+
+                        <!-- KATEGORI -->
+                        <div class="field">
+                            <label for="kategori">
+                                Kategori informasi <span class="req">*</span>
+                            </label>
+
+                            <select id="kategori" name="kategori">
+                                <option value="">-- Pilih kategori --</option>
+                                <option value="Akademik">Akademik</option>
+                                <option value="Kemahasiswaan">Kemahasiswaan</option>
+                                <option value="Prestasi">Prestasi</option>
+                                <option value="Kegiatan">Kegiatan</option>
+                                <option value="Beasiswa">Beasiswa</option>
+                                <option value="Pengumuman">Pengumuman</option>
+                            </select>
+
+                            <p class="hint" id="hint-kategori"></p>
+                            <p class="err" id="err-kategori" aria-live="polite"></p>
+                        </div>
+
+                        <!-- JUDUL INFORMASI -->
+                        <div class="field">
+                            <label for="judul">
+                                Judul informasi <span class="req">*</span>
+                            </label>
+
+                            <input
+                                type="text"
+                                id="judul"
+                                name="judul"
+                                placeholder="Judul singkat dan jelas"
+                                maxlength="100">
+
+                            <p class="err" id="err-judul" aria-live="polite"></p>
+                        </div>
+
+                        <!-- ISI INFORMASI -->
+                        <div class="field">
+                            <label for="isi">
+                                Isi informasi <span class="req">*</span>
+                            </label>
+
+                            <textarea
+                                id="isi"
+                                name="isi"
+                                rows="5"
+                                maxlength="500"
+                                placeholder="Tuliskan informasi minimal 20 karakter"></textarea>
+
+                            <p class="counter">
+                                <span id="hitung-isi">0</span> / 500 karakter
+                            </p>
+
+                            <p class="err" id="err-isi" aria-live="polite"></p>
+                        </div>
+
+                        <!-- PERSETUJUAN -->
+                        <div class="field check">
+                            <input
+                                type="checkbox"
+                                id="setuju"
+                                name="setuju">
+
+                            <label for="setuju">
+                                Saya menyatakan informasi ini benar.
+                                <span class="req">*</span>
+                            </label>
+
+                            <p class="err" id="err-setuju" aria-live="polite"></p>
+                        </div>
+
+                        <!-- TOMBOL FORMULIR -->
+                        <div class="form-actions">
+
+                            <button type="submit" class="btn btn-primary">
+                                Kirim informasi
+                            </button>
+
+                            <button
+                                type="reset"
+                                id="btn-reset"
+                                class="btn btn-ghost">
+                                Kosongkan formulir
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+                <!-- TABEL KIRIMAN -->
+                <aside class="data-panel" aria-labelledby="judul-data">
+
+                    <div class="data-head">
+                        <h3 id="judul-data">Kiriman masuk</h3>
+
+                        <button
+                            type="button"
+                            id="btn-hapus-semua"
+                            class="btn btn-small btn-danger">
+                            Hapus semua
+                        </button>
+                    </div>
+
+                    <div class="table-scroll">
+                        <table id="tabel-kiriman">
+
+                            <thead>
+                                <tr>
+                                    <th>No</th>
+                                    <th>Pengirim</th>
+                                    <th>NIM</th>
+                                    <th>Judul</th>
+                                    <th>Kategori</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="isi-tabel"></tbody>
+
+                        </table>
+                    </div>
+
+                    <p id="kosong-kiriman" class="empty">
+                        Belum ada kiriman.
+                        Data yang valid akan muncul di sini.
+                    </p>
+
+                    <p id="ringkasan-kategori" class="summary"></p>
+
+                </aside>
+
+            </div>
+        </section>
+
+        <!-- KONTAK -->
+        <section id="kontak" class="section">
+            <div class="wrap contact">
+
+                <div>
+                    <h2>Hubungi redaksi</h2>
+
+                    <address>
+                        Universitas Pamulang Kampus Serang<br>
+                        Jl. Raya Serang-Jakarta, Kalodran, Walantaka,
+                        Serang, Banten<br>
+                        Telp/HP: 0821 2422 5399
+                    </address>
+                </div>
+
+                <div>
+                    <h3>Jam layanan redaksi</h3>
+                    <p>Senin sampai Jumat, 08.00 sampai 16.00 WIB</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- TOMBOL KEMBALI KE ATAS -->
+    <button
+        type="button"
+        id="btn-ke-atas"
+        class="to-top"
+        aria-label="Kembali ke atas">
+        Atas
+    </button>
+
+    <!-- MODAL DETAIL BERITA -->
+    <div
+        id="modal"
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-judul">
+
+        <div class="modal-box">
+
+            <button
+                type="button"
+                id="modal-tutup"
+                class="modal-close"
+                aria-label="Tutup detail">
+                Tutup
+            </button>
+
+            <div id="modal-isi"></div>
+
+        </div>
+    </div>
+
+    <!-- AREA NOTIFIKASI -->
+    <div id="toast-area" class="toast-area" aria-live="polite"></div>
+
+    <!-- JQUERY -->
+    <script
+        src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+        crossorigin="anonymous">
+    </script>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+    <script src="js/jquery-app.js"></script>
+
+</body>
+</html>
